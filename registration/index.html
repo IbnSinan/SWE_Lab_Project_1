@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Student Registration Form</h2>
+
+    <form id="registrationForm">
+
+        <!-- Full Name -->
+        <div class="input-box">
+            <label for="fullname">Full Name</label>
+            <input type="text" id="fullname" placeholder="Enter your full name" required>
+        </div>
+
+        <!-- Roll & Student ID -->
+        <div class="row">
+            <div class="input-box">
+                <label for="roll">Roll Number</label>
+                <input type="text" id="roll" placeholder="Enter roll number" required>
+            </div>
+
+            <div class="input-box">
+                <label for="studentid">Student ID</label>
+                <input type="text" id="studentid" placeholder="Enter student ID" required>
+            </div>
+        </div>
+
+        <!-- Department & Series -->
+        <div class="row">
+            <div class="input-box">
+                <label for="department">Department</label>
+                <select id="department" required>
+                    <option value="">Select Department</option>
+                    <option>CSE</option>
+                    <option>EEE</option>
+                    <option>CE</option>
+                    <option>ME</option>
+                    <option>BBA</option>
+                    <option>English</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <label for="series">Series</label>
+                <select id="series" required>
+                    <option value="">Select Series</option>
+                    <option>2021</option>
+                    <option>2022</option>
+                    <option>2023</option>
+                    <option>2024</option>
+                    <option>2025</option>
+                    <option>2026</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Semester & Section -->
+        <div class="row">
+            <div class="input-box">
+                <label for="semester">Semester</label>
+                <select id="semester" required>
+                    <option value="">Select Semester</option>
+                    <option>1st</option>
+                    <option>2nd</option>
+                    <option>3rd</option>
+                    <option>4th</option>
+                    <option>5th</option>
+                    <option>6th</option>
+                    <option>7th</option>
+                    <option>8th</option>
+                </select>
+            </div>
+
+            <div class="input-box">
+                <label for="section">Section</label>
+                <select id="section" required>
+                    <option value="">Select Section</option>
+                    <option>A</option>
+                    <option>B</option>
+                    <option>C</option>
+                    <option>D</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Email & Phone -->
+        <div class="row">
+            <div class="input-box">
+                <label for="email">Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="input-box">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter phone number" required>
+            </div>
+        </div>
+
+        <!-- Date of Birth & Blood Group -->
+        <div class="row">
+            <div class="input-box">
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" required>
+            </div>
+
+            <div class="input-box">
+                <label for="blood">Blood Group</label>
+                <select id="blood">
+                    <option value="">Select Blood Group</option>
+                    <option>A+</option>
+                    <option>A-</option>
+                    <option>B+</option>
+                    <option>B-</option>
+                    <option>AB+</option>
+                    <option>AB-</option>
+                    <option>O+</option>
+                    <option>O-</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- Gender -->
+        <div class="gender">
+            <label>Gender</label>
+
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+        </div>
+
+        <!-- Address -->
+        <div class="input-box">
+            <label for="address">Address</label>
+            <textarea id="address" rows="3" placeholder="Enter your address"></textarea>
+        </div>
+
+        <!-- Guardian -->
+        <div class="row">
+            <div class="input-box">
+                <label for="guardian">Guardian Name</label>
+                <input type="text" id="guardian" placeholder="Guardian name">
+            </div>
+
+            <div class="input-box">
+                <label for="guardianPhone">Guardian Phone</label>
+                <input type="tel" id="guardianPhone" placeholder="Guardian phone number">
+            </div>
+        </div>
+
+        <!-- Country -->
+        <div class="input-box">
+            <label for="country">Country</label>
+            <select id="country" required>
+                <option value="">Select Country</option>
+                <option>Bangladesh</option>
+                <option>India</option>
+                <option>Pakistan</option>
+                <option>Nepal</option>
+                <option>United States</option>
+            </select>
+        </div>
+
+        <!-- Profile Photo -->
+        <div class="input-box">
+            <label for="photo">Profile Photo</label>
+            <input type="file" id="photo" accept="image/*">
+        </div>
+
+        <!-- Password -->
+        <div class="row">
+            <div class="input-box">
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Create password" required>
+            </div>
+
+            <div class="input-box">
+                <label for="confirmPassword">Confirm Password</label>
+                <input type="password" id="confirmPassword" placeholder="Confirm password" required>
+            </div>
+        </div>
+
+        <!-- Terms -->
+        <div class="checkbox">
+            <input type="checkbox" id="terms" required>
+            <label for="terms">I agree to the Terms & Conditions.</label>
+        </div>
+
+        <button type="submit">Register</button>
+
+        <div class="login">
+            Already have an account?
+            <a href="#">Login Here</a>
+        </div>
+
+    </form>
+
+</div>
+
+<!-- External JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
