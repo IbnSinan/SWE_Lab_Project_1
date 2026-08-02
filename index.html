@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RUET Student Dashboard | Shahriar Ahmed Sohan</title>
+    
+    <!-- Google Fonts: Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- App Container -->
+    <div class="app-container">
+        
+        <!-- Sidebar -->
+        <aside class="sidebar glass-panel" id="sidebar">
+            <div class="sidebar-brand">
+                <div class="brand-logo">
+                    <i class="fas fa-university"></i>
+                </div>
+                <div class="brand-text">
+                    <h2>RUET Student Dashboard</h2>
+                    <p>Rajshahi University of Engineering & Technology</p>
+                </div>
+                <button class="close-sidebar" id="closeSidebar"><i class="fas fa-times"></i></button>
+            </div>
+
+            <nav class="sidebar-menu">
+                <ul>
+                    <li class="active"><a href="#"><i class="fas fa-border-all"></i> Dashboard</a></li>
+                    <li><a href="#"><i class="fas fa-user"></i> My Profile</a></li>
+                    <li><a href="#"><i class="fas fa-graduation-cap"></i> Academic Information</a></li>
+                    <li><a href="#"><i class="fas fa-trophy"></i> Achievements</a></li>
+                    <li><a href="#"><i class="fas fa-chart-line"></i> Activity</a></li>
+                    <li><a href="#"><i class="fas fa-cog"></i> Settings</a></li>
+                </ul>
+            </nav>
+
+            <div class="sidebar-footer">
+                <a href="#" class="logout-btn"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            
+            <!-- Top Navbar -->
+            <header class="top-navbar glass-panel">
+                <div class="navbar-left">
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                    <div class="search-bar">
+                        <i class="fas fa-search"></i>
+                        <input type="text" placeholder="Search resources...">
+                    </div>
+                </div>
+
+                <div class="navbar-right">
+                    <div class="welcome-text">
+                        <span>Welcome back, <strong>Shahriar!</strong></span>
+                    </div>
+                    <button class="icon-btn theme-toggle" id="themeToggle" title="Toggle Dark Mode">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="icon-btn notification-btn">
+                        <i class="fas fa-bell"></i>
+                        <span class="badge">3</span>
+                    </button>
+                    <div class="user-avatar">
+                        <img src="https://ui-avatars.com/api/?name=Shahriar+Sohan&background=2563eb&color=fff&size=150" alt="Profile Photo">
+                    </div>
+                </div>
+            </header>
+
+            <!-- Dashboard Content -->
+            <div class="dashboard-grid">
+                
+                <!-- Main Profile Card -->
+                <section class="glass-card profile-card">
+                    <div class="profile-header">
+                        <div class="profile-photo-container">
+                            <img src="https://ui-avatars.com/api/?name=Shahriar+Sohan&background=2563eb&color=fff&size=150" alt="Shahriar Ahmed Sohan" class="profile-photo">
+                            <div class="status-indicator active"></div>
+                        </div>
+                        <h2 class="profile-name">Shahriar Ahmed Sohan</h2>
+                        <p class="profile-id">ID: 2203136</p>
+                        <span class="profile-badge">Student Status: Active</span>
+                    </div>
+                    
+                    <div class="profile-quick-info">
+                        <div class="info-row"><i class="fas fa-envelope"></i> shahriar4026@gmail.com</div>
+                        <div class="info-row"><i class="fas fa-phone-alt"></i> +8801712345678</div>
+                        <div class="info-row"><i class="fas fa-map-marker-alt"></i> Rajshahi, Bangladesh</div>
+                    </div>
+
+                    <div class="profile-actions">
+                        <button class="btn btn-primary"><i class="fas fa-user-edit"></i> Edit Profile</button>
+                        <button class="btn btn-outline"><i class="fas fa-key"></i> Change Password</button>
+                    </div>
+                </section>
+
+                <!-- Information Section (Middle Column) -->
+                <div class="info-column">
+                    
+                    <!-- Personal Info -->
+                    <section class="glass-card">
+                        <h3 class="card-title"><i class="fas fa-id-card"></i> Personal Information</h3>
+                        <div class="data-grid">
+                            <div class="data-item">
+                                <span class="data-label">Gender</span>
+                                <span class="data-value">Male</span>
+                            </div>
+                            <div class="data-item">
+                                <span class="data-label">Age</span>
+                                <span class="data-value">20</span>
+                            </div>
+                            <div class="data-item">
+                                <span class="data-label">Blood Group</span>
+                                <span class="data-value">O+</span>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Academic Info -->
+                    <section class="glass-card">
+                        <h3 class="card-title"><i class="fas fa-book-reader"></i> Academic Information</h3>
+                        <div class="data-grid academic-grid">
+                            <div class="data-item">
+                                <span class="data-label">University</span>
+                                <span class="data-value">RUET</span>
+                            </div>
+                            <div class="data-item">
+                                <span class="data-label">Department</span>
+                                <span class="data-value">CSE</span>
+                            </div>
+                            <div class="data-item">
+                                <span class="data-label">Series</span>
+                                <span class="data-value">22</span>
+                            </div>
+                            <div class="data-item">
+                                <span class="data-label">Semester</span>
+                                <span class="data-value">4-2</span>
+                            </div>
+                        </div>
+                        
+                        <div class="cgpa-showcase">
+                            <div class="cgpa-circle">
+                                <span class="cgpa-val">3.**</span>
+                                <span class="cgpa-label">CGPA</span>
+                            </div>
+                            <div class="credit-stats">
+                                <div class="stat">
+                                    <strong>118</strong>
+                                    <span>Credits Completed</span>
+                                </div>
+                                <div class="stat">
+                                    <strong>42</strong>
+                                    <span>Credits Remaining</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Right Column (Skills & Activity) -->
+                <div class="metrics-column">
+                    
+                    <!-- Skills -->
+                    <section class="glass-card">
+                        <h3 class="card-title"><i class="fas fa-laptop-code"></i> Skills & Proficiency</h3>
+                        <div class="skills-container">
+                            <div class="skill">
+                                <div class="skill-info">
+                                    <span>C Programming</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" data-width="95%"></div></div>
+                            </div>
+                            <div class="skill">
+                                <div class="skill-info">
+                                    <span>Python</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" data-width="90%"></div></div>
+                            </div>
+                            <div class="skill">
+                                <div class="skill-info">
+                                    <span>Algorithms</span>
+                                    <span>88%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" data-width="88%"></div></div>
+                            </div>
+                            <div class="skill">
+                                <div class="skill-info">
+                                    <span>Web Development</span>
+                                    <span>84%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" data-width="84%"></div></div>
+                            </div>
+                            <div class="skill">
+                                <div class="skill-info">
+                                    <span>Cyber Security</span>
+                                    <span>82%</span>
+                                </div>
+                                <div class="progress-bar"><div class="progress" data-width="82%"></div></div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Recent Activity -->
+                    <section class="glass-card">
+                        <h3 class="card-title"><i class="fas fa-history"></i> Recent Activity</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot bg-blue"></div>
+                                <div class="timeline-content">
+                                    <h4>Joined RUET Cyber Security Club</h4>
+                                    <span class="time">Just now</span>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot bg-green"></div>
+                                <div class="timeline-content">
+                                    <h4>Semester information updated</h4>
+                                    <span class="time">2 hours ago</span>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot bg-purple"></div>
+                                <div class="timeline-content">
+                                    <h4>Updated Profile</h4>
+                                    <span class="time">1 day ago</span>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot bg-gray"></div>
+                                <div class="timeline-content">
+                                    <h4>Logged in successfully</h4>
+                                    <span class="time">1 day ago</span>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <footer class="dashboard-footer">
+                <p>&copy; 2026 Rajshahi University of Engineering & Technology (RUET). All Rights Reserved.</p>
+            </footer>
+
+        </main>
+    </div>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
